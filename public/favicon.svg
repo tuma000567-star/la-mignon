@@ -1,4 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#fde8e8"/>
-  <text x="32" y="44" font-family="Georgia, serif" font-size="32" font-weight="300" fill="#c97a7a" text-anchor="middle" letter-spacing="1">L</text>
+  <rect width="64" height="64" rx="12" fill="#fff5f5"/>
+  <!-- 桜の花びら5枚 -->
+  <g transform="translate(32,32)">
+    <!-- 花びら1 -->
+    <ellipse cx="0" cy="-13" rx="5.5" ry="9" fill="#e8a4a4" transform="rotate(0)"/>
+    <!-- 花びら2 -->
+    <ellipse cx="0" cy="-13" rx="5.5" ry="9" fill="#e8a4a4" transform="rotate(72)"/>
+    <!-- 花びら3 -->
+    <ellipse cx="0" cy="-13" rx="5.5" ry="9" fill="#e8a4a4" transform="rotate(144)"/>
+    <!-- 花びら4 -->
+    <ellipse cx="0" cy="-13" rx="5.5" ry="9" fill="#e8a4a4" transform="rotate(216)"/>
+    <!-- 花びら5 -->
+    <ellipse cx="0" cy="-13" rx="5.5" ry="9" fill="#e8a4a4" transform="rotate(288)"/>
+    <!-- 中心 -->
+    <circle cx="0" cy="0" r="5" fill="#fde8e8" stroke="#c97a7a" stroke-width="1.5"/>
+    <!-- 花芯の点 -->
+    <circle cx="0" cy="-2" r="1" fill="#c97a7a"/>
+    <circle cx="1.8" cy="1" r="1" fill="#c97a7a"/>
+    <circle cx="-1.8" cy="1" r="1" fill="#c97a7a"/>
+  </g>
 </svg>
