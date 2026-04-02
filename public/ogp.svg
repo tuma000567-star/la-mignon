@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff8f8"/>
+      <stop offset="50%" style="stop-color:#fde8e8"/>
+      <stop offset="100%" style="stop-color:#fff4f0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e8a4a4"/>
+      <stop offset="100%" style="stop-color:#c97a7a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- 装飾円 右上 -->
+  <circle cx="1050" cy="80" r="280" fill="rgba(232,164,164,0.12)"/>
+  <!-- 装飾円 左下 -->
+  <circle cx="120" cy="560" r="200" fill="rgba(232,164,164,0.08)"/>
+
+  <!-- 左ライン装飾 -->
+  <rect x="80" y="180" width="4" height="200" rx="2" fill="url(#accent)"/>
+
+  <!-- サロン名 -->
+  <text x="112" y="240" font-family="Georgia, serif" font-size="52" font-weight="300" fill="#333333" letter-spacing="8">La Mignon</text>
+  <text x="113" y="292" font-family="serif" font-size="18" fill="#c97a7a" letter-spacing="4">ラ・ミニョン</text>
+
+  <!-- メインキャッチ -->
+  <text x="112" y="380" font-family="serif" font-size="54" font-weight="700" fill="#333333" letter-spacing="2">食べながら、運動せずに、</text>
+  <text x="112" y="450" font-family="serif" font-size="54" font-weight="700" fill="#333333" letter-spacing="2">3ヶ月で体が変わる。</text>
+
+  <!-- ピンクライン -->
+  <rect x="112" y="474" width="80" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- サブテキスト -->
+  <text x="112" y="520" font-family="serif" font-size="22" fill="#666666" letter-spacing="2">耳ツボダイエット専門サロン｜千葉市幕張</text>
+
+  <!-- バッジ -->
+  <rect x="112" y="548" width="260" height="44" rx="22" fill="url(#accent)"/>
+  <text x="242" y="576" font-family="serif" font-size="18" fill="white" text-anchor="middle" letter-spacing="2">カウンセリング無料</text>
+</svg>
