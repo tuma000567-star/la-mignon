@@ -1,0 +1,189 @@
+.reservation-section {
+  background: var(--warm-white);
+  border-top: 1px solid var(--gray-light);
+}
+
+.reservation-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.reservation-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.reservation-header .gold-line {
+  margin: 16px auto 24px;
+}
+
+.contact-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.contact-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 24px;
+  border: 1px solid var(--gray-light);
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.contact-option span {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+}
+
+.contact-option strong {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.contact-phone {
+  color: var(--charcoal);
+}
+
+.contact-phone:hover {
+  border-color: var(--gold);
+  background: rgba(201, 169, 110, 0.04);
+}
+
+.contact-line {
+  color: var(--line-green);
+  border-color: #d0f0d0;
+  background: rgba(0, 185, 0, 0.02);
+}
+
+.contact-line:hover {
+  border-color: var(--line-green);
+  background: rgba(0, 185, 0, 0.06);
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: var(--gray);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.required {
+  background: var(--gold);
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  letter-spacing: 0.05em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  border: 1px solid var(--gray-light);
+  background: white;
+  padding: 12px 14px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--charcoal);
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 18px;
+  font-size: 15px;
+  letter-spacing: 0.15em;
+  margin-top: 8px;
+}
+
+.form-success {
+  text-align: center;
+  padding: 64px 24px;
+  background: white;
+  border: 1px solid var(--gray-light);
+}
+
+.success-icon {
+  width: 56px;
+  height: 56px;
+  background: var(--gold);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin: 0 auto 20px;
+}
+
+.form-success h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 300;
+  margin-bottom: 12px;
+}
+
+.form-success p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.form-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #dc2626;
+  padding: 12px 16px;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .contact-options {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

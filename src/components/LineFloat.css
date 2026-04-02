@@ -1,0 +1,49 @@
+/* ボトムバー全体 */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  height: 64px;
+  box-shadow: 0 -2px 20px rgba(0,0,0,0.12);
+}
+
+.bottom-bar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.2s;
+  text-decoration: none;
+}
+
+.bottom-bar-btn:hover { filter: brightness(1.08); }
+
+.bottom-bar-btn svg  { width: 20px; height: 20px; flex-shrink: 0; }
+
+.bottom-bar-btn span {
+  font-size: 13px;
+  letter-spacing: 0.05em;
+}
+
+.bottom-bar-phone   { background: #555; }
+.bottom-bar-line    { background: var(--line-green); }
+.bottom-bar-reserve { background: var(--pink, #e8a4a4); }
+
+/* ページコンテンツがバーに隠れないよう余白 */
+body { padding-bottom: 64px; }
+
+@media (max-width: 360px) {
+  .bottom-bar-btn span { display: none; }
+  .bottom-bar-btn svg  { width: 22px; height: 22px; }
+}
